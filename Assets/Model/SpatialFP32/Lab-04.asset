@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33b71fae31e6c7d438e8566dc713e666, type: 3}
+  m_Name: Lab-04
+  m_EditorClassIdentifier: Gaussians.ThreeD::Gaussians.ThreeD.GaussianSplat3DAsset
+  m_FormatVersion: 20231020
+  m_SplatCount: 524288
+  m_BoundsMin: {x: -15.765638, y: -4.7577314, z: 0.105485916}
+  m_BoundsMax: {x: 2.8201632, y: 10.375237, z: 4.121311}
+  m_DataHash:
+    serializedVersion: 2
+    Hash: a9ea2b4854b99e9597d0a488e1331140
+  m_BoundsIncludeSplatExtents: 1
+  m_RenderBoundsMin: {x: -18.90696, y: -6.111554, z: -4.7672043}
+  m_RenderBoundsMax: {x: 5.452796, y: 15.392593, z: 7.7139482}
+  m_FloatSplats: {fileID: 4900000, guid: 1a15a4d8cea894dc99357d55432674bd, type: 3}
+  m_FloatSH: {fileID: 4900000, guid: 4259bd8499cd94241860f9c696664e28, type: 3}
+  m_FloatSHDegree: 3
+  m_FloatSHStorage: 0
+  m_PosFormat: 0
+  m_ScaleFormat: 0
+  m_SHFormat: 0
+  m_ColorFormat: 0
+  m_PosData: {fileID: 0}
+  m_ColorData: {fileID: 0}
+  m_OtherData: {fileID: 0}
+  m_SHData: {fileID: 0}
+  m_ChunkData: {fileID: 0}
+  m_Cameras: []
